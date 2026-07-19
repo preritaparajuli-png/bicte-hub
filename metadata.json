@@ -1,0 +1,6 @@
+{
+  "name": "BICTE Educational Portal",
+  "description": "A professional, high-converting educational portal for the Bachelor of Information and Communication Technology Education (BICTE) program under Tribhuvan University, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

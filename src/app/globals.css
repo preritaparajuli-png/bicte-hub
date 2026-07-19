@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Quicksand", "Poppins", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Premium Custom Theme Colors */
+  --color-cream: #FFFFFF; /* Pure White (Dominant 60% Main Canvas) */
+  --color-purple-card: #F8F9FA; /* Structural blocks / card backgrounds */
+  --color-charcoal: #1A252C; /* Deep Charcoal Slate */
+  --color-grass: #58D68D; /* Soft Green for Specialized Progress / Status */
+  --color-accent-yellow: #E67E22; /* Accent Primary (Orange Buttons / Streaks) */
+  --color-magenta: #FDEBD0; /* Accent Soft (Warm pastel orange banner) */
+
+  /* Semantic aliases */
+  --color-canvas: #FFFFFF;
+  --color-card-bg: #F8F9FA;
+  --color-accent-primary: #E67E22;
+  --color-accent-soft: #FDEBD0;
+  --color-accent-secondary: #5DADE2; /* Light blue badge level */
+  --color-status-accent: #58D68D;
+
+  --color-text-title: #1A252C;
+  --color-text-subtitle: #2C3E50;
+  --color-text-body: #566573;
+
+  --color-forest: #1A252C;
+  --color-ice: #F8F9FA;
+  --color-cyan: #5DADE2;
+  --color-lime: #E67E22;
+
+  --color-brand-950: #1A252C;
+  --color-brand-900: #2C3E50;
+  --color-brand-800: #2C3E50;
+  --color-brand-700: #566573;
+  --color-brand-600: #566573;
+  --color-brand-50: #F8F9FA;
+  
+  --color-gold-50: #FDEBD0;   /* Warm pastel orange */
+  --color-gold-100: #FDEBD0;  
+  --color-gold-500: #E67E22;  /* Accent Primary */
+  --color-gold-600: #1A252C;  
+  --color-gold-700: #2C3E50;
+  --color-gold-800: #566573;
+}
+
+/* Global scroll behavior and styling enhancements */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FFFFFF; /* Pure White (Dominant 60%) */
+  color: #566573; /* Muted Steel Gray default body text */
+}
+
+/* Smooth custom deep charcoal & soft shadows */
+.shadow-premium {
+  box-shadow: 0 10px 40px -15px rgba(26, 37, 44, 0.1);
+}
+
+.shadow-premium-lg {
+  box-shadow: 0 20px 50px -10px rgba(26, 37, 44, 0.15);
+}
+
+/* Custom animations with theme colors */
+@keyframes gold-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-gold-shimmer {
+  background: linear-gradient(90deg, #1A252C, #E67E22, #5DADE2, #1A252C);
+  background-size: 200% 100%;
+  animation: gold-shimmer 8s infinite linear;
+}
